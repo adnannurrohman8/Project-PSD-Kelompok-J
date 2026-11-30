@@ -18,18 +18,12 @@ Project-PSD-Kelompok/
 ├── README.md
 ├── .gitignore
 ├── DATASET/
-│   ├── raw/
-│   │   └── dataset_awal.csv
-│   └── processed/
-│       ├── dataset_clean.csv
-│       ├── X_train.csv
-│       ├── X_test.csv
-│       ├── y_train.csv
-│       └── y_test.csv
+│   ├── datasetplacementprediction.csv
+│   ├── datasetplacementprediction.xlsx
 ├── NOTEBOOK/
-│   ├── 01_eda_cleaning.ipynb
-│   ├── 02_feature_model1.ipynb
-│   ├── 03_model2.ipynb
+│   ├── Eksplorasi_Data.ipynb
+│   ├── Feature Engineering & Algoritma 1.ipynb
+│   ├── Algoritma 2.ipynb
 │   ├── 04_evaluasi.ipynb
 │   └── Final_Project_Merged.ipynb
 ├── LAPORAN/
